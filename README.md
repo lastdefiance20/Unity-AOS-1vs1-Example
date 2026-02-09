@@ -1,5 +1,8 @@
 # Ezreal Unity Project with Python Control
 
+## Visual Demo
+![Ezreal AI Demo](Assets/Demo/demo.mp4)
+
 This Unity project features an Ezreal-like character (from League of Legends) with abilities (Q, F, G) and an enemy AI. It includes a TCP/UDP interface for external control via Python, allowing for automated testing or AI agent integration.
 
 ## Features
